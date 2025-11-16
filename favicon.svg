@@ -1,0 +1,39 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle with Gradient -->
+  <circle cx="256" cy="256" r="256" fill="url(#bgGradient)"/>
+  
+  <!-- Hexagon Shape -->
+  <path d="M256 80L400 160V320L256 400L112 320V160L256 80Z" fill="url(#hexGradient)" stroke="url(#strokeGradient)" stroke-width="8"/>
+  
+  <!-- Inner Glow Circle -->
+  <circle cx="256" cy="256" r="140" fill="url(#glowGradient)" opacity="0.3"/>
+  
+  <!-- Letter B -->
+  <path d="M200 180H260C280 180 295 185 305 195C315 205 320 218 320 235C320 245 318 253 314 260C310 267 304 272 296 275C306 278 313 284 318 292C323 300 325 310 325 322C325 340 320 354 310 364C300 374 285 379 265 379H200V180ZM235 260H255C263 260 269 258 273 254C277 250 279 244 279 236C279 228 277 222 273 218C269 214 263 212 255 212H235V260ZM235 347H258C267 347 274 345 279 341C284 337 286 330 286 321C286 312 284 305 280 301C276 297 269 295 260 295H235V347Z" fill="white"/>
+  
+  <!-- Shine Effect -->
+  <path d="M150 150Q200 100 300 150" stroke="white" stroke-width="4" opacity="0.3" stroke-linecap="round"/>
+  
+  <!-- Gradients -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    
+    <linearGradient id="hexGradient" x1="112" y1="80" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    
+    <linearGradient id="strokeGradient" x1="112" y1="80" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#e9d5ff"/>
+    </linearGradient>
+    
+    <radialGradient id="glowGradient" cx="256" cy="256" r="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

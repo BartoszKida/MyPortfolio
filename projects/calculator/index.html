@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator - Professional Calculator App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="../../index.html#projects" class="back-btn">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Back to Portfolio
+    </a>
+
+    <div class="container">
+        <div class="app-header">
+            <h1>Advanced Calculator</h1>
+            <p>Professional calculator with history and scientific functions</p>
+        </div>
+
+        <div class="calculator-wrapper">
+            <div class="calculator">
+                <div class="mode-toggle">
+                    <button class="mode-btn active" data-mode="basic">Basic</button>
+                    <button class="mode-btn" data-mode="scientific">Scientific</button>
+                </div>
+
+                <div class="display-container">
+                    <div class="previous-operand" id="previousOperand"></div>
+                    <div class="current-operand" id="currentOperand">0</div>
+                </div>
+
+                <div class="advanced-buttons" id="advancedButtons">
+                    <button class="btn function" data-function="sin">sin</button>
+                    <button class="btn function" data-function="cos">cos</button>
+                    <button class="btn function" data-function="tan">tan</button>
+                    <button class="btn function" data-function="log">log</button>
+                    <button class="btn function" data-function="sqrt">√</button>
+                    <button class="btn function" data-function="pow">x²</button>
+                    <button class="btn function" data-function="pi">π</button>
+                    <button class="btn function" data-function="e">e</button>
+                </div>
+
+                <div class="buttons">
+                    <button class="btn clear" data-action="clear">AC</button>
+                    <button class="btn function" data-action="delete">DEL</button>
+                    <button class="btn function" data-action="percent">%</button>
+                    <button class="btn operator" data-operator="/">÷</button>
+
+                    <button class="btn number" data-number="7">7</button>
+                    <button class="btn number" data-number="8">8</button>
+                    <button class="btn number" data-number="9">9</button>
+                    <button class="btn operator" data-operator="*">×</button>
+
+                    <button class="btn number" data-number="4">4</button>
+                    <button class="btn number" data-number="5">5</button>
+                    <button class="btn number" data-number="6">6</button>
+                    <button class="btn operator" data-operator="-">−</button>
+
+                    <button class="btn number" data-number="1">1</button>
+                    <button class="btn number" data-number="2">2</button>
+                    <button class="btn number" data-number="3">3</button>
+                    <button class="btn operator" data-operator="+">+</button>
+
+                    <button class="btn number" data-number="0">0</button>
+                    <button class="btn number" data-number=".">.</button>
+                    <button class="btn equals" data-action="equals">=</button>
+                </div>
+            </div>
+
+            <div class="history-panel">
+                <div class="history-header">
+                    <h3>History</h3>
+                    <button class="clear-history" id="clearHistory">Clear All</button>
+                </div>
+                <div class="history-list" id="historyList">
+                    <div class="empty-history">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <p>No calculations yet</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
